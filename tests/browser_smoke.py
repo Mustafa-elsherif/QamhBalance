@@ -64,6 +64,15 @@ def exercise(page, width):
     page.select_option("#region",index=1)
     assert page.locator("tbody tr").count()==13
     page.select_option("#shock","30")
+
+    page.click("#language")
+    assert page.locator("html").get_attribute("lang") == "en"
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
+
+    assert page.locator("tbody tr").count() == 13
+    assert page.locator("#shock").input_value() == "30"
+    assert "Lower Egypt" in page.locator("#region option:checked").inner_text()
+    page.click("#language")
     with page.expect_download():
         page.click("#save")
     page.click("#reset")

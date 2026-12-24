@@ -1,6 +1,6 @@
 # سُنْبُلة · QamhBalance
 
-[افتح المنصة بالعربي](https://mustafa-elsherif.github.io/QamhBalance/) · [English dashboard](https://mustafa-elsherif.github.io/QamhBalance/?lang=en)
+[افتح المنصة بالعربي](https://mustafa-elsherif.github.io/QamhBalance/) · [English dashboard](https://mustafa-elsherif.github.io/QamhBalance/?lang=en) · [Before harvest in English](https://mustafa-elsherif.github.io/QamhBalance/harvest.html?lang=en)
 
 المنصة بتفتح بالعربي. تقدر تغيّر اللغة من غير ما تفقد السيناريو أو ترتيب الجدول أو بحثك. ابحث باسم المحطة أو المنطقة بأي من اللغتين. ملف CSV بيتنزّل بلغة العرض.
 

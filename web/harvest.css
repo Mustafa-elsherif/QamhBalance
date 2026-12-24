@@ -58,3 +58,13 @@ h1{font-size:56px}
 figcaption{line-height:1.5}
 footer{gap:8px}
 }
+
+html[lang=en] body{font:18px/1.55 Georgia,serif}
+html[lang=en] h1{font-size:clamp(40px,5vw,76px);line-height:1.1;margin:16px 0}
+html[lang=en] h2{font-size:clamp(25px,2vw,34px)}
+html[lang=en] output{float:right}
+html[lang=en] table,html[lang=en] strong{text-align:left}
+html[lang=en] .track b{transform:translateX(-50%)}
+#language{font:17px Arial,sans-serif}
+.values{flex-wrap:wrap;gap:6px}
+@media(max-width:600px){header{gap:10px}header b{font-size:26px}header a{font-size:16px}#language{padding:5px 8px}.values span{font-size:16px}.panel label{min-width:135px}select{max-width:100%}}
