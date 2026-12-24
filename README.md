@@ -1,5 +1,9 @@
 # سُنْبُلة · QamhBalance
 
+**[Compare storage allocations across 27 agricultural regions](https://mustafa-elsherif.github.io/QamhBalance/)** · Change a scenario, inspect the paired values and export the matching records.
+
+Photo for context only · موسم الحصاد في الشرقية · تصوير <a href="https://commons.wikimedia.org/wiki/File:Wheat_harvest_-_Egypt.jpg">دعاء عادل</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · صورة مصغّرة ومقتصّة. The figures below use the documented data and scenario assumptions.
+
 **[قبل الحصاد · توزيع السعة تحت عدم اليقين](https://mustafa-elsherif.github.io/QamhBalance/harvest.html)** · [Regional guarantee and independent solver](docs/FLOOR.md)
 
 Equitable planning for wheat storage across Egyptian agricultural reporting zones with constrained integer optimization.
