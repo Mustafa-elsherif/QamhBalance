@@ -1,5 +1,7 @@
 # سُنْبُلة · QamhBalance
 
+**[قبل الحصاد · توزيع السعة تحت عدم اليقين](https://mustafa-elsherif.github.io/QamhBalance/harvest.html)** · [Regional guarantee and independent solver](docs/FLOOR.md)
+
 Equitable planning for wheat storage across Egyptian agricultural reporting zones with constrained integer optimization.
 
 **[Open the Arabic dashboard](https://mustafa-elsherif.github.io/QamhBalance/)** · [Methods](docs/METHOD.md) · [Data provenance](docs/DATA.md) · [Reproduction](docs/RUNBOOK.md) · [Releases](https://github.com/Mustafa-elsherif/QamhBalance/releases)
