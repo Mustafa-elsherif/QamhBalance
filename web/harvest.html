@@ -1,0 +1,40 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'self' 'unsafe-inline';object-src 'none';base-uri 'none'">
+<title>قبل الحصاد | سُنبلة</title>
+<link rel="stylesheet" href="harvest.css">
+<header><b>سُنبلة</b><span>دفتر القمح المصري &nbsp; / &nbsp; ٠١</span><a href="./">توزيع المخازن ↗</a></header>
+<main>
+<div class="opener">
+<figure><img src="sharqia.jpg" alt="رفع حزمة من سنابل القمح وقت الحصاد في محافظة الشرقية">
+<figcaption>موسم الحصاد في الشرقية · تصوير <a href="https://commons.wikimedia.org/wiki/File:Wheat_harvest_-_Egypt.jpg">دعاء عادل</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · صورة مصغّرة ومقتصّة</figcaption></figure>
+<section>
+<small>دراسة تفاعلية &nbsp; • &nbsp; موسم ٢٠٢٣ / ٢٠٢٤</small>
+<h1>قبل الحصاد</h1>
+<h2>لو اختلف محصول القمح عن التوقّعات، إزاي نوزّع المخازن؟</h2>
+<p>بنقارن خطتين بنفس عدد وحدات التخزين. الأولى بتوزّع حسب الإنتاج المنشور، والتانية بتحاول ترفع أقل نسبة تغطية مضمونة حسابيًا بين أربعة أقاليم.</p>
+<a class="go" href="#trial">جرّب توزيعك ↓</a>
+</section></div>
+<div id="trial">
+<div class="panel">
+<label>وحدات التخزين <output id="count">60</output><input type="range" id="budget" min="10" max="150" step="5" value="60"></label>
+<label>سعة الوحدة بالطن<select id="size"><option>5000</option><option selected>10000</option><option>20000</option></select></label>
+<label>تغيّر إنتاج الأراضي الجديدة<select id="shock"><option value="0">ثابت</option><option value="10">± ١٠٪</option><option value="20" selected>± ٢٠٪</option><option value="30">± ٣٠٪</option></select></label>
+<button id="reset">القيم الأصلية ↻</button></div>
+<div class="story">
+<div><small>أقل تغطية بين الأقاليم</small><strong id="delta"></strong><p id="sentence" aria-live="polite"></p>
+<div class="legend"><span>● ضمان الأقاليم</span><span>○ حسب الإنتاج</span></div></div>
+<div id="regions"></div>
+</div>
+<p class="note" id="explain"></p>
+</div>
+<section class="list">
+<div><h2>مين اتغيّر نصيبه؟</h2><select id="region" aria-label="عرض إقليم"><option value="">كل الأقاليم</option></select><button id="save">تنزيل الجدول ↓</button></div>
+<div class="scroll"><table><thead><tr><th>المنطقة</th><th>الإنتاج بالطن</th><th>حسب الإنتاج</th><th>ضمان الأقاليم</th><th>فرق الوحدات</th></tr></thead><tbody></tbody></table></div>
+</section>
+<details><summary>إزاي اتحسب الضمان؟</summary>
+<p>بنفترض إن إنتاج الأراضي القديمة ثابت وإن إنتاج الأراضي الجديدة بيتحرك داخل النطاق المختار. بنحسب لكل منطقة أصغر كمية ممكن تتخزّن في أسوأ إنتاج، وبنجمعها للإقليم ونقسم على أعلى إنتاج محتمل للإقليم. النسبة دي حد محافظ ينطبق داخل الافتراضات. أصغر إنتاج وأعلى إنتاج ممكن ما يحصلوش مع بعض.</p>
+<p>بندور على أكبر حد أدنى ممكن بين الأقاليم باستخدام وحدات كاملة. مفيش بيانات عن الصوامع القائمة أو تكاليف النقل أو زمن التوريد. ده تمرين افتراضي، ومش تقدير لفقد القمح أو توصية بمكان بناء صومعة.</p>
+<p>الأرقام من جدول القمح بوزارة الزراعة المصرية، موسم ٢٠٢٣ / ٢٠٢٤. مجموع المناطق أعلى بطنّين من الإجمالي المنشور. حافظنا على أرقام المناطق، والنوبارية صف مستقل.</p></details>
+<footer><a href="https://github.com/Mustafa-elsherif/QamhBalance/blob/main/docs/FLOOR.md">طريقة الحساب والاختبارات ↗</a> <a href="https://github.com/Mustafa-elsherif/QamhBalance/blob/main/data/wheat.csv">بيانات المناطق ↗</a></footer>
+</main><script type="module" src="harvest.mjs"></script></html>

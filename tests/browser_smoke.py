@@ -36,6 +36,24 @@ def exercise(page, width):
         page.screenshot(path="docs/images/live.png",full_page=True)
 
 
+    page.goto(f"http://127.0.0.1:{http.server_port}/harvest.html",wait_until="networkidle")
+    page.wait_for_selector("tbody tr")
+    assert page.inner_text("#delta")=="5.92%"
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
+    assert page.locator("img").evaluate("e=>e.naturalWidth>0")
+    page.select_option("#region",index=1)
+    assert page.locator("tbody tr").count()==13
+    page.select_option("#shock","30")
+    with page.expect_download():
+        page.click("#save")
+    page.click("#reset")
+    assert page.locator("tbody tr").count()==27
+    assert not errors,errors
+    if os.getenv("CAPTURE"):
+        page.evaluate("scrollTo(0,0)")
+        page.screenshot(path=f"docs/images/harvest-{width}.jpg",quality=82,full_page=True)
+
+
 if __name__ == "__main__":
     handler = partial(SimpleHTTPRequestHandler, directory="_site")
     with ThreadingHTTPServer(("127.0.0.1", 0), handler) as http:
