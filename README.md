@@ -30,3 +30,5 @@ With 60 blocks the balanced allocation reached 23 reporting zones and covered 59
 Visit http://127.0.0.1:8000/. The interface runs on static files. The analysis uses Python, NumPy, pandas, SciPy and scikit-learn. [Rebuild everything](docs/RUNBOOK.md) to change the assumptions.
 
 Independent research prototype by [Mustafa ElSherif](https://github.com/Mustafa-elsherif). No institutional endorsement. [MIT](LICENSE) for original software. See [data terms](docs/DATA.md) for source material.
+
+[طلب تجربة تخطيط السعة للمؤسسات الزراعية](docs/PILOT.md)
