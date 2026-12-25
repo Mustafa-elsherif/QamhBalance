@@ -24,6 +24,10 @@ With 60 blocks the balanced allocation reached 23 reporting zones and covered 59
 
 المنفعة بتوازن بين الإنتاج ونسبة التغطية. الوحدات افتراضية ولا تقيس عجز الصوامع الفعلي. مجموع المناطق أعلى بطنّين من الإجمالي المنشور.
 
+## How it works
+
+![How it works. 27 regions: Published wheat production, checked against its total. Blocks: 60 units of 10,000 tonnes. Two aims: Production, and how much of it is covered. Integer optimiser: Exact, and checked by a second solver. 36 scenarios: Every one can be opened and downloaded.](docs/diagrams/how-it-works.webp)
+
 ## Explore the evidence
 
 - [Audit the source](notebooks/01-source.ipynb) and inspect [the data checks](results/audit.json).
